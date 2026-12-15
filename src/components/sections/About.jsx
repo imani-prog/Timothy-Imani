@@ -62,7 +62,7 @@ export default function About() {
                   <div className="flex items-start gap-3">
                     <GraduationCap size={18} className="mt-0.5 text-orange-700 shrink-0" />
                     <span className="text-sm text-slate-600 leading-relaxed">
-                      BSc Computer Science, Machakos University, Awaiting Graduation
+                      BSc Computer Science, Machakos University, Graduated 6<sup>th</sup> Nov 2026
                     </span>
                   </div>
 
