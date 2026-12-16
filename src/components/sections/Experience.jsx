@@ -10,57 +10,57 @@ export default function Experience() {
             Experience
           </h2>
           <h3 className="mt-2 text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
-            Where I've Worked
+            Where I've Worked &amp; Contributed
           </h3>
         </div>
 
         <div className="relative">
-          {/* Vertical timeline line */}
-          <div className="absolute left-[19px] top-2 bottom-2 w-px bg-slate-200 dark:bg-slate-800" />
+          <div aria-hidden="true" className="absolute left-4.75 top-2 bottom-2 w-px bg-slate-200 dark:bg-slate-800" />
 
-          <div className="space-y-12">
+          <ol aria-label="Professional experience" className="space-y-8">
             {experience.map((job) => (
-              <div key={job.company} className="relative pl-14">
-                {/* Timeline dot */}
+              <li key={job.company} className="relative pl-14">
                 <div className="absolute left-0 top-1 w-10 h-10 flex items-center justify-center">
-                  <Briefcase size={28} className="text-orange-700" />
+                  <Briefcase size={24} className="text-orange-700" aria-hidden="true" />
                 </div>
 
-                <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 mb-3">
-                  <h4 className="text-lg font-semibold text-slate-900">
-                    {job.role}
-                  </h4>
-                  <span className="inline-flex items-center gap-1.5 text-xs font-semibold">
-                    <Calendar size={13} />
-                    {job.period}
-                  </span>
-                </div>
+                <article className="">
+                  <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <h4 className="text-lg font-semibold text-slate-900">
+                      {job.role}
+                    </h4>
+                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-600">
+                      <Calendar size={13} aria-hidden="true" />
+                      {job.period}
+                    </span>
+                  </div>
 
-                <div className="mb-4 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
-                  <p className="font-medium text-orange-700 dark:text-orange-400">
-                    {job.company}
-                  </p>
-                  {job.Location && (
-                    <p className="text-xs sm:text-sm font-medium text-right">
-                      {job.Location}
+                  <div className="mt-1 mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+                    <p className="font-medium text-orange-700 dark:text-orange-400">
+                      {job.company}
                     </p>
-                  )}
-                </div>
+                    {job.location && (
+                      <p className="text-xs sm:text-sm text-slate-500">
+                        {job.location}
+                      </p>
+                    )}
+                  </div>
 
-                <ul className="space-y-2.5">
-                  {job.points.map((point, i) => (
-                    <li
-                      key={i}
-                      className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed flex gap-2.5"
-                    >
-                      <span className="mt-2 w-1 h-1 rounded-full bg-orange-400 flex-shrink-0" />
-                      {point}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+                  <ul className="space-y-2.5">
+                    {job.points.map((point) => (
+                      <li
+                        key={point}
+                        className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed flex gap-2.5"
+                      >
+                        <span aria-hidden="true" className="mt-2 w-1 h-1 rounded-full bg-orange-400 shrink-0" />
+                        {point}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              </li>
             ))}
-          </div>
+          </ol>
         </div>
       </div>
     </section>

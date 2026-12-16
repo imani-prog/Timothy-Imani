@@ -33,7 +33,7 @@ export default function Hero() {
         </div>
 
         <div className="inline-flex flex-col items-center w-full">
-          <h1 className="text-[2.25rem] leading-[1.05] tracking-[-0.04em] sm:text-7xl font-extrabold text-slate-900 break-words px-2">
+          <h1 className="text-[2.25rem] leading-[1.05] tracking-[-0.04em] sm:text-7xl font-extrabold text-slate-900 wrap-break-word px-2">
             I'm Timothy Imani.
           </h1>
 
@@ -61,7 +61,7 @@ export default function Hero() {
         <div className="mt-5 flex justify-center sm:mt-8 sm:flex-row sm:items-center sm:justify-center sm:gap-5">
           <a
             href="#about"
-            className="w-full max-w-[220px] px-5 py-3 rounded-[26px] bg-orange-600 text-white text-base font-semibold shadow-md hover:bg-orange-800 transition-all duration-200 sm:w-auto sm:max-w-[320px] sm:px-7 sm:py-3 sm:text-lg"
+            className="w-full max-w-55 px-5 py-3 rounded-[26px] bg-orange-600 text-white text-base font-semibold shadow-md hover:bg-orange-800 transition-all duration-200 sm:w-auto sm:max-w-[320px] sm:px-7 sm:py-3 sm:text-lg"
           >
             More About Me
           </a>
