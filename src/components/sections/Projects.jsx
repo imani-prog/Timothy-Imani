@@ -7,15 +7,15 @@ export default function Projects() {
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-4">
           <h2 className=" font-semibold uppercase tracking-wider text-orange-700">
-            Sample Projects
+            Selected Work
           </h2>
           <h3 className="mt-2 text-2xl sm:text-3xl font-bold text-slate-900">
-            Things I've Built
+            Projects &amp; Case Studies
           </h3>
         </div>
 
         <p className="text-center text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mb-12">
-            Below are some of the projects I've worked on, showcasing my skills in software development, cloud computing, and web development. Each project demonstrates my ability to create well-architected, reliable, and scalable solutions.
+          A closer look at the products, the capabilities they bring together, and the technologies behind them.
         </p>
 
         <div className="grid sm:grid-cols-2 gap-6">

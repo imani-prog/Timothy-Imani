@@ -4,11 +4,9 @@ import VirtechImage from '../assets/Virtech.png'
 import TilliqoImage from '../assets/Tilliqo.png'
 
 export const projects = [
-
-
-
   {
     name: 'MediLink - Healthcare Platform',
+    category: 'Healthcare',
     image: MediLinkImage,
     techStack: [
       'React',
@@ -19,14 +17,18 @@ export const projects = [
       'PostgreSQL',
       'Docker',
     ],
-    description:
-      'A comprehensive healthcare platform for Africa that connects patients, clinics, and community health workers. Features include patient registration, clinic finder, health worker connectivity, and real-time support.',
+    overview:
+      'A healthcare platform designed to connect patients, clinics, and community health workers, making care discovery and support easier to access.',
+    highlights: [
+      'Patient registration and clinic discovery',
+      'Connections between patients and community health workers',
+      'Real-time support',
+    ],
     liveUrl: 'https://medilink-public.vercel.app',
-    githubUrl: 'https://github.com/imani-prog',
   },
-
   {
-    name: 'Virtech - Ecommerce Platform',
+    name: 'Virtech - E-commerce Platform',
+    category: 'Commerce & IT Services',
     image: VirtechImage,
     techStack: [
       'React',
@@ -37,14 +39,18 @@ export const projects = [
       'PostgreSQL',
       'Docker',
     ],
-    description:
-      'A modern e-commerce plartform for a Company that sells electronics, offers Hardware repair services, and offeres IT support services.',
+    overview:
+      'A web platform for a company that brings its electronics sales, hardware repair, and IT support services together.',
+    highlights: [
+      'Electronics sales',
+      'Hardware repair services',
+      'IT support services',
+    ],
     liveUrl: 'https://virteck-solutions.vercel.app/',
-    githubUrl: 'https://github.com/imani-prog',
   },
-
   {
     name: 'Inspire Me',
+    category: 'AI & Developer Tools',
     image: InspireMeImage,
     techStack: [
       'Spring Boot',
@@ -53,14 +59,19 @@ export const projects = [
       'React',
       'AI Integration',
     ],
-    description:
-      'Daily motivational quotes app for coding inspiration. Integrated with AI to deliver personalized motivation during coding sessions, with a simple and clean interface for staying inspired while debugging.',
+    overview:
+      'A coding-focused motivation app that combines daily quotes with AI-generated encouragement for developers.',
+    highlights: [
+      'Daily motivational quotes',
+      'Personalized motivation through AI integration',
+      'Designed for coding and debugging sessions',
+    ],
     liveUrl: 'https://inspire-me-one.vercel.app/',
     githubUrl: 'https://github.com/imani-prog/InspireMeFrontend.git',
   },
-
   {
     name: 'Tilliqo - Point of Sale System',
+    category: 'Retail & Payments',
     image: TilliqoImage,
     techStack: [
       'React',
@@ -71,9 +82,14 @@ export const projects = [
       'PostgreSQL',
       'Docker',
     ],
-    description:
-      'A point-of-sale system built for how Kenyan businesses actually sell — checkout, inventory tracking, M-Pesa payments, and sales reporting in one place. Currently under active development. The coming-soon landing page is live while the core platform is being built.',
+    overview:
+      'A point-of-sale platform for Kenyan businesses, planned to bring checkout, inventory, M-Pesa payments, and sales reporting together.',
+    highlights: [
+      'Checkout and inventory tracking',
+      'M-Pesa payments',
+      'Sales reporting',
+    ],
+    status: 'In development — landing page only',
     liveUrl: 'https://tilliqo.vercel.app/',
-    githubUrl: 'https://github.com/imani-prog',
   },
 ]
