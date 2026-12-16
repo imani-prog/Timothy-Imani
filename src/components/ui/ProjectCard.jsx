@@ -14,7 +14,7 @@ export default function ProjectCard({ project }) {
   } = project
 
   return (
-    <article className="bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col hover:shadow-lg transition-shadow">
+    <article className="bg-white border border-slate-200  overflow-hidden flex flex-col hover:shadow-lg transition-shadow">
       <img
         src={image}
         alt={`${name} project preview`}
