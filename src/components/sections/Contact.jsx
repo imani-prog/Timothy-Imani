@@ -56,7 +56,7 @@ export default function Contact() {
                 type="text"
                 required
                 placeholder="Your name"
-                className="w-full rounded-xl border border-slate-300 focus:outline-none focus:ring-2 focus:ring-orange-700 focus:border-transparent bg-white px-4 py-3 text-sm text-slate-900 transition"
+                className="w-full rounded-xl border border-slate-300 focus:outline-none  focus:ring-orange-700 focus:border-transparent bg-white px-4 py-3 text-sm text-slate-900 transition"
               />
             </div>
 
@@ -70,7 +70,7 @@ export default function Contact() {
                 type="email"
                 required
                 placeholder="you@example.com"
-                className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-700 focus:border-transparent outline-none transition"
+                className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-orange-700 focus:border-transparent outline-none transition"
               />
             </div>
           </div>
@@ -84,7 +84,7 @@ export default function Contact() {
               name="subject"
               type="text"
               placeholder="Project inquiry"
-              className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-2 focus:ring-orange-700 focus:border-transparent outline-none transition"
+              className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:outline-none focus:ring-orange-700 focus:border-transparent outline-none transition"
             />
           </div>
 
@@ -98,7 +98,7 @@ export default function Contact() {
               rows="5"
               required
               placeholder="Tell me a little about your project..."
-              className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-orange-700 focus:border-transparent text-slate-900 outline-none transition"
+              className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm focus:outline-none focus:ring-orange-700 focus:border-transparent text-slate-900 outline-none transition"
             />
           </div>
 

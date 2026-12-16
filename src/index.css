@@ -16,6 +16,12 @@ section[id] {
   outline-offset: 3px;
 }
 
+#contact input:focus-visible,
+#contact textarea:focus-visible {
+  outline: 1px solid #c2410c;
+  outline-offset: 1px;
+}
+
 body {
   font-family: 'Inter', system-ui, sans-serif;
   text-rendering: optimizeLegibility;
