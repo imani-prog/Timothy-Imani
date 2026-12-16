@@ -1,5 +1,5 @@
 /* eslint-disable no-unused-vars */
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { Menu, X, Moon, Sun } from 'lucide-react'
 import useDarkMode from '../../hooks/useDarkMode'
 
@@ -17,10 +17,22 @@ const NAV_LINKS = [
 export default function Navbar() {
   // const [isDark, setIsDark] = useDarkMode()
   const [menuOpen, setMenuOpen] = useState(false)
+  const menuButtonRef = useRef(null)
+
+  const closeMenuOnEscape = (event) => {
+    if (event.key === 'Escape') {
+      setMenuOpen(false)
+      menuButtonRef.current?.focus()
+    }
+  }
 
   return (
     <header className="fixed justify-center top-0 left-0 right-0 z-50 bg-white/80  backdrop-blur-md border-b border-slate-200">
-      <nav className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+      <nav
+        aria-label="Primary navigation"
+        onKeyDown={closeMenuOnEscape}
+        className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between"
+      >
         <a href="#" className="font-bold font-serif text-lg text-slate-900">
           Timothy Imani <span aria-hidden="true"></span>
         </a>
@@ -28,7 +40,7 @@ export default function Navbar() {
         {/* Desktop links */}
         <ul className="hidden md:flex items-center gap-8">
           {NAV_LINKS.map((link) => (
-            <li key={link.href}>
+            <li key={link.label}>
               <a
                 href={link.href}
                 className="font-serif font-semibold  hover:text-orange-700 dark:hover:text-orange-400 transition-colors"
@@ -59,8 +71,12 @@ export default function Navbar() {
             {isDark ? <Sun size={18} /> : <Moon size={18} />}
           </button> */}
           <button
+            ref={menuButtonRef}
+            type="button"
             onClick={() => setMenuOpen(!menuOpen)}
-            aria-label="Toggle menu"
+            aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-expanded={menuOpen}
+            aria-controls="mobile-navigation"
             className="p-2 rounded-lg text-slate-600"
           >
             {menuOpen ? <X size={22} /> : <Menu size={22} />}
@@ -70,6 +86,9 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       <div
+        id="mobile-navigation"
+        aria-hidden={!menuOpen}
+        inert={!menuOpen}
         className={
           `md:hidden overflow-hidden transition-all duration-500 ease-in-out ` +
           (menuOpen
@@ -80,7 +99,7 @@ export default function Navbar() {
         <div className="bg-white  border-t border-slate-200  px-5 py-4">
           <ul className="flex flex-col gap-4">
             {NAV_LINKS.map((link) => (
-              <li key={link.href}>
+              <li key={link.label}>
                 <a
                   href={link.href}
                   onClick={() => setMenuOpen(false)}

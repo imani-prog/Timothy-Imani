@@ -105,7 +105,8 @@ export default function ProjectCard({ project }) {
             >
               <img
                 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
-                alt="GitHub Icon"
+                alt=""
+                aria-hidden="true"
                 className="w-4 h-4 object-contain"
               />
               GitHub

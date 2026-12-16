@@ -15,13 +15,21 @@ export default function BackToTop() {
   }, []);
 
   const scrollToTop = () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      window.scrollTo(0, 0);
+      return;
+    }
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   return (
-    <div className="group fixed bottom-6 right-6 z-50">
+    <div
+      className="group fixed bottom-6 right-6 z-50"
+      aria-hidden={!visible}
+    >
       <button
         onClick={scrollToTop}
+        disabled={!visible}
         aria-label="Back to top"
         className={`relative p-3 rounded-full shadow-lg
           bg-orange-700 text-white dark:bg-white
@@ -32,7 +40,7 @@ export default function BackToTop() {
       >
         <ArrowUp size={30} />
       </button>
-      <span className="pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-semibold text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
+      <span aria-hidden="true" className="pointer-events-none absolute right-full mr-3 top-1/2 -translate-y-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-semibold text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
         Back to top
       </span>
     </div>

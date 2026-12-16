@@ -1,7 +1,7 @@
-import MediLinkImage from '../assets/MediLink.png'
-import InspireMeImage from '../assets/InspireMe.png'
-import VirtechImage from '../assets/Virtech.png'
-import TilliqoImage from '../assets/Tilliqo.png'
+import MediLinkImage from '../assets/MediLink.webp'
+import InspireMeImage from '../assets/InspireMe.webp'
+import VirtechImage from '../assets/Virtech.webp'
+import TilliqoImage from '../assets/Tilliqo.webp'
 
 export const projects = [
   {

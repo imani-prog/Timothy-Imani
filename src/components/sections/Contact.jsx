@@ -44,7 +44,7 @@ export default function Contact() {
           </p>
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-5 border border-gray-200  p-5 sm:p-7">
+        <form onSubmit={handleSubmit} aria-busy={status === 'sending'} className="space-y-5 border border-gray-200  p-5 sm:p-7">
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="fullName" className="mb-2 block text-sm font-medium text-slate-700">
@@ -111,14 +111,23 @@ export default function Contact() {
               {status === 'sending' ? 'SENDING...' : 'SUBMIT'}
             </button>
 
+            {status === 'sending' && (
+              <p role="status" aria-live="polite" className="text-sm text-slate-600">
+                Sending your message...
+              </p>
+            )}
             {status === 'sent' && (
-              <p className="text-sm text-green-600 font-medium">
+              <p role="status" aria-live="polite" className="text-sm text-green-600 font-medium">
                 Message sent — I&apos;ll get back to you soon!
               </p>
             )}
             {status === 'error' && (
-              <p className="text-sm text-red-600 font-medium">
-                Something went wrong. Please try emailing me directly.
+              <p role="alert" className="text-sm text-red-600 font-medium">
+                Something went wrong. Please email me at{' '}
+                <a className="underline" href="mailto:timothyimani128@gmail.com">
+                  timothyimani128@gmail.com
+                </a>
+                .
               </p>
             )}
           </div>
@@ -129,7 +138,8 @@ export default function Contact() {
             <a href="https://github.com/imani-prog" target="_blank" rel="noreferrer" aria-label="GitHub" className="group relative flex shrink-0 items-center justify-center p-1 transition hover:scale-105">
               <img
                 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg"
-                alt="GitHub"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
@@ -139,7 +149,8 @@ export default function Contact() {
             <a href="https://wa.me/+254743669252" target="_blank" rel="noreferrer" aria-label="WhatsApp" className="group relative flex shrink-0 items-center justify-center p-1 transition hover:scale-105">
               <img
                 src="https://cdn.simpleicons.org/whatsapp/25D366"
-                alt="WhatsApp"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
@@ -149,7 +160,8 @@ export default function Contact() {
             <a href="https://www.linkedin.com/in/timothy-imani-5677ba253" target="_blank" rel="noreferrer" aria-label="LinkedIn" className="group relative flex shrink-0 items-center justify-center p-1 transition hover:scale-105">
               <img
                 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
-                alt="LinkedIn"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
@@ -159,7 +171,8 @@ export default function Contact() {
             <a href="https://x.com/Imani_dvp" target="_blank" rel="noreferrer" aria-label="Twitter" className="group relative flex shrink-0 items-center justify-center p-1 transition hover:scale-105">
               <img
                 src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg"
-                alt="Twitter"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
@@ -169,7 +182,8 @@ export default function Contact() {
             <a href="https://www.reddit.com/user/KindlyAd3304/" target="_blank" rel="noreferrer" aria-label="Reddit" className="group relative flex shrink-0 items-center justify-center transition hover:scale-105">
               <img
                 src="https://cdn.simpleicons.org/reddit/FF4500"
-                alt="Reddit"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
@@ -179,7 +193,8 @@ export default function Contact() {
             <a href="https://t.me/Gladiator_CTO" target="_blank" rel="noreferrer" aria-label="Telegram" className="group relative flex shrink-0 items-center justify-center p-1 transition hover:scale-105">
               <img
                 src="https://cdn.simpleicons.org/telegram/26A5E4"
-                alt="Telegram"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
@@ -190,7 +205,8 @@ export default function Contact() {
             <a href="https://medium.com/@timothyimani128" target="_blank" rel="noreferrer" aria-label="Medium" className="group relative flex shrink-0 items-center justify-center p-1 transition hover:scale-105">
               <img
                 src="https://cdn.simpleicons.org/medium/000000"
-                alt="Medium"
+                alt=""
+                aria-hidden="true"
                 className="h-7 w-7 object-contain sm:h-9 sm:w-9"
               />
               <span className="pointer-events-none absolute -top-8 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-slate-900 px-2 py-1 text-[10px] font-medium text-white opacity-0 shadow-lg transition-opacity duration-200 group-hover:opacity-100">
