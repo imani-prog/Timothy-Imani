@@ -75,7 +75,7 @@ export default function ProjectCard({ project }) {
               {techStack.map((tech) => (
                 <span
                   key={tech}
-                  className="text-[11px] px-2.5 py-1 rounded-full bg-orange-50 text-orange-700 font-medium"
+                  className="text-[11px] px-2.5 py-1 rounded-full bg-gray-100 text-orange-700 font-medium"
                 >
                   {tech}
                 </span>
